@@ -1,8 +1,8 @@
 # Funniest Autocorrect Fail
 
-[![Funniest Autocorrect Fail](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154.svg)](https://make.fun/c/u-zeroxfive-funniest-autocorrect-fail-ddf82154)
-[![Rank](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/vivcupu21/makefun-autocorrect-20261127/rank.svg)](https://make.fun/c/u-zeroxfive-funniest-autocorrect-fail-ddf82154)
-[![Reward](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/vivcupu21/makefun-autocorrect-20261127/reward.svg)](https://make.fun/c/u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+[![Funniest Autocorrect Fail](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+[![Rank](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/vivcupu21/makefun-autocorrect-20261127/rank.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+[![Reward](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/vivcupu21/makefun-autocorrect-20261127/reward.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154)
 
 Entry for the make.fun bounty **Funniest Autocorrect Fail** (`u-zeroxfive-funniest-autocorrect-fail-ddf82154`).
 
